@@ -1,3 +1,5 @@
+#compromised
+43.153.28.66
 #[ALL-BU][SOCMNCH][IOC-LIST] 27112026 n0n Ransomware Group
 81.161.239.10
 185.157.161.148
