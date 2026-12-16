@@ -1,3 +1,8 @@
+#[ALL-BU][SOCMNCH][IOC-LIST] 17122026 GreyNoise Threat 13 GT13
+newpayapp.com
+data-zt.newpayapp.com
+api-zt.newpayapp.com
+2ev5.newpayapp.com
 #[ALL-BU][SOCMNCH][IOC-LIST] 27112026 n0n Ransomware Group
 ntpsync.io
 uberip.com
