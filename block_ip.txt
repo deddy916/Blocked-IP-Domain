@@ -1,3 +1,5 @@
+#ALL-BU__SOCMNCH__IOC-LIST__The_Com_s_Identity-Centric_Extortion_Operations_Are_Using_Cloud-Enabled_Lateral_Movement.xlsx
+213.210.58.97
 #[ALL-BU][SOCMNCH][IOC-LIST] 17122026 Fortinet_Fixes_Critical_FortiManager_Flaw_Exploited_in_the_Wild
 166.88.100.226
 13.193.195.208
