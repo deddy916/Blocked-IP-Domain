@@ -1,3 +1,7 @@
+#ALL-BU__SOCMNCH__IOC-LIST__SUOMIRAT_Meet_the_Rust_backdoor_distributed_via_KongTuke_with_worm_capabilities.xlsx
+91.190.100.45
+89.106.83.100
+82.102.16.46
 #ALL-BU__SOCMNCH__IOC-LIST__The_Com_s_Identity-Centric_Extortion_Operations_Are_Using_Cloud-Enabled_Lateral_Movement.xlsx
 213.210.58.97
 1.3.6.1
