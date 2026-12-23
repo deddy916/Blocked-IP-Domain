@@ -1,3 +1,6 @@
+#ALL-BU__SOCMNCH__IOC-LIST__CrushFTP_Exploit_Leads_to_Data_Exfiltration_and_INC_Ransomware.xlsx
+185.196.8.195
+146.70.41.131
 #ALL-BU__SOCMNCH__IOC-LIST__SUOMIRAT_Meet_the_Rust_backdoor_distributed_via_KongTuke_with_worm_capabilities.xlsx
 91.190.100.45
 89.106.83.100
