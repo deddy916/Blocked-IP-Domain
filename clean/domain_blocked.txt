@@ -1,3 +1,5 @@
+#ALL-BU__SOCMNCH__IOC-LIST__Everest_Ransomware.xlsx
+onionmail.org
 #ALL-BU__SOCMNCH__IOC-LIST__CrushFTP_Exploit_Leads_to_Data_Exfiltration_and_INC_Ransomware.xlsx
 s3.us-west-1.wasabisys.com
 s3.us-central-1.wasabisys.com
