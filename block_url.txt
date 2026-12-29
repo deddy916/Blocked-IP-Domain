@@ -1,3 +1,11 @@
+#ALL-BU__SOCMNCH__IOC-LIST__How_we_traced_an_AWS_intrusion_to_three_CyberStrikeAI_hosts.xlsx
+https://wa.me/85260000000
+#ALL-BU__SOCMNCH__IOC-LIST__Abuse_with_RMMs_The_Needle_in_a_Haystack.xlsx
+https://pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev/update.bin
+https://enter.open-fast-ports.com/App_Extensions/d7103bd7-ca5d-4f74-8359-04cb04d6f829/Payload.ashx
+https://files.catbox.moe/b2wfms.bin
+https://3-shared-ai.theworkpc.com/RuntimeHost.exe
+https://3-shared-ai.theworkpc.com/api/boot/event
 #ALL-BU__SOCMNCH__IOC-LIST__ARTEX_29122026
 62.83.42.39:8787
 62.83.185.233:443
