@@ -1,3 +1,8 @@
+#ALL-BU__SOCMNCH__IOC-LIST__ARTEX_29122026
+62.83.42.39
+62.83.185.233
+69.164.211.86
+70.185.124.57
 #ALL-BU__SOCMNCH__IOC-LIST__Beware_the_SparroWock_The_backdoor_that_bites__the_commands_that_catch.xlsx
 216.238.110.120
 38.54.57.17
