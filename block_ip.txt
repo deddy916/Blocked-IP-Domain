@@ -1,3 +1,5 @@
+#ALL-BU__SOCMNCH__IOC-LIST__Tambahan_31122026
+202.155.24.46
 #ALL-BU__SOCMNCH__IOC-LIST__Attack_by_IP_Bad_Reputation_on_31_Des_2026.xlsx
 23.153.36.26
 23.153.36.19
